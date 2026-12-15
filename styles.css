@@ -874,3 +874,8 @@ h2[id]{scroll-margin-top:110px}
 }
 .home-hero-btns{display:none}
 @media (max-width:600px){.home-hero-btns{display:flex;justify-content:center;margin-top:28px}.home-hero-btns .btn{width:100%;text-align:center;justify-content:center}}
+
+.brace-item{display:flex;gap:22px;align-items:flex-start;margin-top:18px}
+.brace-item img{width:130px;flex:none;border-radius:6px;background:#fff;margin-top:26px}
+.brace-item h4{margin-top:22px}
+@media (max-width:600px){.brace-item{gap:14px}.brace-item img{width:88px}}
