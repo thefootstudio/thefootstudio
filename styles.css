@@ -879,3 +879,7 @@ h2[id]{scroll-margin-top:110px}
 .brace-item img{width:130px;flex:none;border-radius:6px;background:#fff;margin-top:26px}
 .brace-item h4{margin-top:22px}
 @media (max-width:600px){.brace-item{gap:14px}.brace-item img{width:88px}}
+
+
+/* Our Story snippet and page */
+#our-story{padding-top:10px}.snip{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}.snip p{color:var(--muted);margin-bottom:1.2em}.snip>img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;object-position:center}.snip .story-quote img{width:96px;height:96px;flex:0 0 96px;object-fit:cover}.os-read{max-width:720px;margin:0 auto}.os-read p{color:var(--muted);margin-bottom:1.2em;font-size:1.02rem;line-height:1.75}.os-read .story-quote{margin:36px 0}.os-read .story-quote img{width:96px;height:96px;flex:0 0 96px;object-fit:cover}.os-photo{margin:40px 0}.os-photo img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain}@media(max-width:760px){.snip{grid-template-columns:1fr;gap:32px}}
